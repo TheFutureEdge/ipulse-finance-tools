@@ -1,7 +1,7 @@
 {
   "name": "@thefutureedge/ipulse-finance-tools",
-  "version": "1.0.0",
-  "description": "Fourteen investment, borrowing, retirement and precious metal calculators for Node.js and the browser.",
+  "version": "1.1.0",
+  "description": "Eighteen historical investment, borrowing, retirement and precious metal calculators for Node.js and the browser.",
   "license": "MIT",
   "type": "module",
   "exports": {

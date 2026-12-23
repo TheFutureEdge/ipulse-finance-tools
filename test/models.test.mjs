@@ -71,7 +71,7 @@ test('share counts preserve fractions but prices do not display sub-cent digits'
 });
 test('every model has a live URL, source, current version and offline example',()=>{
   const models=catalog.filter(x=>x.repo==='ipulse-finance-tools');
-  assert.deepEqual(models.map(x=>x.model).sort(),[...Object.keys(fields),'gold','silver'].sort());
+  assert.deepEqual(models.map(x=>x.model).sort(),[...Object.keys(fields),'gold','silver','history','spy-return','backtest','salary'].sort());
   assert.equal(new Set(catalog.map(x=>x.path)).size,catalog.length);
   const md=read('README.md'), html=read('demo.html');
   for(const entry of catalog) {

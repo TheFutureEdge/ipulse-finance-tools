@@ -21,6 +21,24 @@ function bullion(data,gold) {
       ['Dealer payout',money(value.payout)],['Spread',money(value.spread)]],
     note:'Enter a quote in US dollars per troy ounce. Payout is a percentage of melt value.'};
 }
+function historyInputs(id) {
+  if(!['salary','backtest','history','spy-return'].includes(id))return null;
+  const labels=id==='salary'?['Annual salary','Earlier CPI','Later CPI']:['Budget','Starting close','Ending close'];
+  const values=id==='salary'?[70000,250,300]:[1000,100,135];
+  if(id==='backtest'){labels.push('Second starting close','Second ending close');values.push(100,85);}
+  return labels.map((label,i)=>({label,key:'v'+i,value:values[i]}));
+}
+function historical(id,data){
+  const [budget,start,end,b,c]=Object.values(data).map(Number);
+  if(id==='salary'){
+    const r=purchasingPower(budget,start,end);
+    return {headline:'Equivalent salary',value:money(r.equivalent),metrics:[['Inflation',r.inflation.toFixed(2)+'%']],note:'Use two CPI levels from the same series.'};
+  }
+  const asset=(id,x,y,weight)=>({id,prices:[{date:'2020-01-02',v:x},{date:'2021-01-04',v:y}],currency:'USD',actions:[],weight});
+  const list=id==='backtest'?[asset('A',start,end,50),asset('B',b,c,50)]:[asset('A',start,end,100)];
+  const r=backtest(list,{start:'2020-01-02',end:'2021-01-04',budget,dividends:'exclude'});
+  return {headline:'Ending value',value:money(r.value),metrics:[['Price return',r.change.toFixed(2)+'%']],note:'Two user-supplied prices per holding. The portfolio example is equally weighted. Supply split-adjusted values. No market feed or dividends.'};
+}
 function update() {
   const id = selector.value;
   const data = Object.fromEntries(new FormData(form));
@@ -30,7 +48,7 @@ function update() {
   table.replaceChildren();
   note.textContent='';
   try {
-    const result = fields[id] ? calculate(id,data) : bullion(data,id==='gold');
+    const result = historyInputs(id) ? historical(id,data) : fields[id] ? calculate(id,data) : bullion(data,id==='gold');
     total.replaceChildren(make('h2',result.headline),make('strong',result.value));
     for(const [k,v] of result.metrics) metrics.append(make('dt',k),make('dd',v));
     note.textContent=result.note;
@@ -49,7 +67,7 @@ function selectTool() {
   const id=selector.value;
   document.querySelector('#online').href='https://ipulseai.com'+tools.find(t=>t.model===id).path;
   form.replaceChildren();
-  for(const field of fields[id] ?? itemFields(id==='gold')) {
+  for(const field of fields[id] ?? historyInputs(id) ?? itemFields(id==='gold')) {
     const label=make('label',field.label);
     const input=document.createElement('input');
     input.type=field.date?'date':'number';

@@ -75,98 +75,126 @@
     "title": "Gold calculator",
     "path": "/tools/gold-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "gold"
   },
   {
     "title": "Silver calculator",
     "path": "/tools/silver-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "silver"
   },
   {
     "title": "CD calculator",
     "path": "/tools/cd-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "cd"
   },
   {
     "title": "Treasury bill calculator",
     "path": "/tools/treasury-bill-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "treasury-bill"
   },
   {
     "title": "Bond yield calculator",
     "path": "/tools/bond-yield-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "bond-yield"
   },
   {
     "title": "Mortgage recast calculator",
     "path": "/tools/mortgage-recast-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "mortgage-recast"
   },
   {
     "title": "Mortgage payoff calculator",
     "path": "/tools/mortgage-payoff-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "mortgage-payoff"
   },
   {
     "title": "Roth IRA calculator",
     "path": "/tools/roth-ira-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "roth-ira"
   },
   {
     "title": "401(k) match calculator",
     "path": "/tools/401k-match-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "401k-match"
   },
   {
     "title": "Future value calculator",
     "path": "/tools/future-value-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "future-value"
   },
   {
     "title": "Stock profit calculator",
     "path": "/tools/stock-profit-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "stock-profit"
   },
   {
     "title": "Stock split calculator",
     "path": "/tools/stock-split-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "stock-split"
   },
   {
     "title": "Dividend yield calculator",
     "path": "/tools/dividend-yield-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "dividend-yield"
   },
   {
     "title": "Portfolio rebalancing calculator",
     "path": "/tools/portfolio-rebalancing-calculator",
     "repo": "ipulse-finance-tools",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "model": "portfolio-rebalancing"
+  },
+  {
+    "title": "Historical investment calculator",
+    "path": "/tools/historical-investment-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.1.0",
+    "model": "history"
+  },
+  {
+    "title": "S&P 500 return calculator",
+    "path": "/tools/sp-500-return-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.1.0",
+    "model": "spy-return"
+  },
+  {
+    "title": "Portfolio backtester",
+    "path": "/tools/portfolio-backtester",
+    "repo": "ipulse-finance-tools",
+    "version": "1.1.0",
+    "model": "backtest"
+  },
+  {
+    "title": "Salary inflation calculator",
+    "path": "/tools/salary-inflation-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.1.0",
+    "model": "salary"
   }
 ]
