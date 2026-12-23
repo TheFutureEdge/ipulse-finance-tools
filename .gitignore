@@ -1,0 +1,5 @@
+node_modules/
+dist/
+/demo.html
+*.tgz
+.DS_Store

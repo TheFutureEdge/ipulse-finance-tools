@@ -1,0 +1,172 @@
+[
+  {
+    "title": "ETF overlap tool",
+    "path": "/tools/etf-overlap-tool",
+    "repo": "etf-overlap",
+    "version": "1.2.0"
+  },
+  {
+    "title": "Savings rate calculator",
+    "path": "/tools/savings-rate-calculator",
+    "repo": "savings-rate-calculator",
+    "version": "1.1.0"
+  },
+  {
+    "title": "Investment goal calculator",
+    "path": "/tools/investment-goal-calculator",
+    "repo": "investment-goal-calculator",
+    "version": "1.1.0"
+  },
+  {
+    "title": "Bond ladder calculator",
+    "path": "/tools/bond-ladder-calculator",
+    "repo": "bond-ladder-calculator",
+    "version": "1.1.0"
+  },
+  {
+    "title": "CD ladder calculator",
+    "path": "/tools/cd-ladder-calculator",
+    "repo": "cd-ladder-calculator",
+    "version": "1.1.0"
+  },
+  {
+    "title": "DCA calculator",
+    "path": "/tools/dca-calculator",
+    "repo": "dca-calculator",
+    "version": "1.1.1"
+  },
+  {
+    "title": "Dividend income and reinvestment calculator",
+    "path": "/tools/dividend-calculator",
+    "repo": "dividend-cashflow",
+    "version": "1.1.0"
+  },
+  {
+    "title": "Stock average calculator",
+    "path": "/tools/stock-average-calculator",
+    "repo": "stock-average-calculator",
+    "version": "1.1.1"
+  },
+  {
+    "title": "Asset allocation calculator",
+    "path": "/tools/asset-allocation-calculator",
+    "repo": "asset-allocation-calculator",
+    "version": "1.1.0"
+  },
+  {
+    "title": "Expense ratio calculator",
+    "path": "/tools/expense-ratio-calculator",
+    "repo": "expense-ratio-calculator",
+    "version": "1.2.1"
+  },
+  {
+    "title": "Coast FIRE calculator",
+    "path": "/tools/coast-fire-calculator",
+    "repo": "coast-fire-calculator",
+    "version": "1.1.1"
+  },
+  {
+    "title": "Retirement withdrawal calculator",
+    "path": "/tools/retirement-withdrawal-calculator",
+    "repo": "retirement-withdrawal-calculator",
+    "version": "1.1.0"
+  },
+  {
+    "title": "Gold calculator",
+    "path": "/tools/gold-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "gold"
+  },
+  {
+    "title": "Silver calculator",
+    "path": "/tools/silver-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "silver"
+  },
+  {
+    "title": "CD calculator",
+    "path": "/tools/cd-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "cd"
+  },
+  {
+    "title": "Treasury bill calculator",
+    "path": "/tools/treasury-bill-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "treasury-bill"
+  },
+  {
+    "title": "Bond yield calculator",
+    "path": "/tools/bond-yield-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "bond-yield"
+  },
+  {
+    "title": "Mortgage recast calculator",
+    "path": "/tools/mortgage-recast-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "mortgage-recast"
+  },
+  {
+    "title": "Mortgage payoff calculator",
+    "path": "/tools/mortgage-payoff-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "mortgage-payoff"
+  },
+  {
+    "title": "Roth IRA calculator",
+    "path": "/tools/roth-ira-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "roth-ira"
+  },
+  {
+    "title": "401(k) match calculator",
+    "path": "/tools/401k-match-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "401k-match"
+  },
+  {
+    "title": "Future value calculator",
+    "path": "/tools/future-value-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "future-value"
+  },
+  {
+    "title": "Stock profit calculator",
+    "path": "/tools/stock-profit-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "stock-profit"
+  },
+  {
+    "title": "Stock split calculator",
+    "path": "/tools/stock-split-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "stock-split"
+  },
+  {
+    "title": "Dividend yield calculator",
+    "path": "/tools/dividend-yield-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "dividend-yield"
+  },
+  {
+    "title": "Portfolio rebalancing calculator",
+    "path": "/tools/portfolio-rebalancing-calculator",
+    "repo": "ipulse-finance-tools",
+    "version": "1.0.0",
+    "model": "portfolio-rebalancing"
+  }
+]

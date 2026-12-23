@@ -1,0 +1,32 @@
+{
+  "name": "@thefutureedge/ipulse-finance-tools",
+  "version": "1.0.0",
+  "description": "Fourteen investment, borrowing, retirement and precious metal calculators for Node.js and the browser.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./catalog.json": "./catalog.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "catalog.json",
+    "demo.html",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/demo.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "sideEffects": false,
+  "repository": "github:TheFutureEdge/ipulse-finance-tools",
+  "homepage": "https://ipulseai.com/tools",
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
